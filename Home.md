@@ -15,4 +15,4 @@ http://foodtrack.eburcat.com
 * Integrate with IFTTT? HabitRPG?
 
 ### Side note
-This project was created mostly for me to train with AngularJS, javascript, GitHub, Heroku, node.js, express, jasmine, protractor, gamification, improving my eating habits.
+This project was created mostly for me to train with AngularJS, javascript, GitHub, Heroku, PhoneGap?, node.js, express, jasmine, protractor, gamification, improving my eating habits.
