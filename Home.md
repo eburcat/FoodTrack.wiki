@@ -18,3 +18,4 @@ http://foodtrack.eburcat.com
 This project was created mostly for me to train with AngularJS, javascript, GitHub, PhoneGap/Ionic?, material-design,  jasmine, karma, protractor, gamification and improving my eating habits.
 Heroku, mongoDB?, node.js, express may be replaced by parse.com to have a quicker start.
 Currently hosted on S3 with CloudFront.
+Facebook will probably be used as a simple identity provider, later I prefer to add/replace with SQRL and/or simple email/password.
